@@ -3,17 +3,23 @@
         <title>Page 1</title>
         <link rel="stylesheet" href="../style.css">
     </head>
-    <body class="sub-page">
-        <h1>Page 1</h1>
-        <p>This is the first page</p>
-        <a href="../index.html">Go back to the main page</a>
-
-        <!-- fadeIn, fadeOut dan fadeTo -->
-        <button class="hilang">Hilang!</button>
-        <button class="muncul">Muncul!</button>
-        <button class="fd-to">FadeTo 0.5</button>
-        <button class="fd-to1">Reset</button>
+    <body class="page1">
         <div id="target"></div>
+
+        <div class="page1-buttons">
+            <img
+                class="page1-hero-img"
+                src="../assets/playful-cat-cartoon-illustration-for-kidsartboard-x-249710.png"
+                alt=""
+                width="280"
+            >
+            <a class="page1-back" href="../index.html">Go back to the main page</a>
+            <div class="page1-buttons-row">
+                <button type="button" class="hilang">Off</button>
+                <button type="button" class="muncul">On</button>
+                <button type="button" class="fd-to">Peek</button>
+            </div>
+        </div>
 
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
         <script src="../script.js"></script>

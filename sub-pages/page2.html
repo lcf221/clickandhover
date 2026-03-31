@@ -3,13 +3,29 @@
         <title>Page 2</title>
         <link rel="stylesheet" href="../style.css">
     </head>
-    <body class="sub-page">
-        <h1>Page 2</h1>
-        <p>This is the second page</p>
-        <a href="../index.html">Go back to the main page</a>
+    <body class="page2">
+        <div class="page2-chase-stage" aria-hidden="true">
+            <img
+                id="page2-mouse"
+                class="page2-chase-mouse"
+                src="../assets/mouse.png"
+                alt=""
+            >
+            <img
+                id="page2-cat"
+                class="page2-chase-cat"
+                src="../assets/playful-cat-cartoon-illustration-for-kidsartboard-x-249710.png"
+                alt=""
+            >
+        </div>
 
-        <div id="block"></div>
-        <button id="go">&raquo; Run</button>
+        <div class="page1-buttons">
+            <div class="page2-ui-spacer" aria-hidden="true"></div>
+            <a class="page1-back" href="../index.html">Go back to the main page</a>
+            <div class="page1-buttons-row">
+                <button type="button" id="go">&raquo; Chase</button>
+            </div>
+        </div>
 
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
         <script src="../script.js"></script>
